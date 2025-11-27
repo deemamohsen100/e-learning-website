@@ -1,0 +1,156 @@
+
+
+
+body{
+    display: flex;
+    flex-direction: column;
+
+    background:var(--bg-color); 
+    direction: ltr;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+}
+
+a{
+    text-decoration: none;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  background:var(--primary-color);
+    color: white;
+    width: 100%;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.mode{
+    width: 50%;
+    justify-content: right;
+
+}
+
+/*end header*/
+#chatbox{
+    flex: 1;
+    overflow-y:auto ;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+      
+}
+
+
+.message{
+    max-width: 40%;
+  padding: 10px 15px;
+  margin: 10px;
+  border-radius: 15px;
+  font-size: 16px;
+   opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+     to { opacity: 1; } 
+    }
+
+
+.bot { 
+    background-color: var(--card-bg); 
+    box-shadow: 0 0 5px #ccc; 
+    align-self: flex-start; 
+}
+
+
+/*end chatbox*/
+.user {
+     background-color: var(--user-message); 
+     color:black;
+     align-self: flex-end; 
+}
+
+
+/* start controls*/
+#controls {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: var(--bg-color);
+  border-top: 1px solid var(--border-color);
+  flex-wrap: wrap;
+
+}
+
+select,
+ input,
+  button {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+input { 
+    flex: 1;
+}
+
+#send {
+  background-color:var(--primary-color) ;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+#send:hover { 
+    background-color:var(--primary-hover) ; 
+}
+button{
+    cursor: pointer;
+}
+
+/*end controls*/
+
+#suggestions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;/*عشان لو ضفت اقتراحات اخرى*/
+  justify-content: center;
+  background: var(--bg-color);
+  padding: 10px;
+}
+#suggestions button {
+  background:var(--user-message);
+  border: 1px solid #a5d6a7;
+  color: var(--suggestion-btn-text-color);
+  cursor: pointer;
+}
+#suggestions button:hover {
+     background: var(--suggestion-btn-hover);
+}
+.link{
+  color:var(--primary-color);
+  display: block;
+}
+
+@media(max-width:517px){
+    header{
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .mode{
+        margin-top: 10px;
+    }
+    .toggle{
+        margin: 0 auto;
+    }
+}
+@media(max-width:991px){
+    .mode{
+        justify-content: right;
+    }
+
+}

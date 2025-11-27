@@ -1,0 +1,63 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  src:url('../fonts/BeVietnamPro-Regular.ttf') format('truetype'),
+  url('../fonts/BeVietnamPro-Medium.ttf') format('truetype');
+}
+body{
+    font-family: "Be Vietnam Pro"; 
+}
+
+/******************************************************************** start sec-1 *******************************************************************************/
+.our-pricings{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 85px;
+    align-items: center;
+    flex-wrap: wrap;
+    /* border-bottom: solid 1px #E4E4E7; */
+}
+.our-pricings-word h1{
+    font-size: clamp(28px , 10vw , 38px);
+    font-weight: 600;
+    line-height: 70px;
+}
+.our-pricings-p{
+    width: clamp(358px , 50vw , 600px);
+    font-size: clamp(14px , 5vw , 16px);
+    font-weight: 400;
+    color: var(--text-color-courses);
+    /* background-color: aqua; */
+}
+.line{
+    width: 113%;
+    height: 2px;
+    background-color:var(--line-color) ;
+    margin: 40px auto;
+    margin-left: -6%;
+   
+}
+.monthly-yearly{
+    margin:70px auto;
+}
+.plans{
+    margin-top: -50px;
+}
+
+@media(min-width:696px) and (max-width:850px){
+    .our-pricings{
+      flex-direction: column;
+    }
+    
+}
+@media(max-width:695px){
+    .container-custom{
+        width: 86%;
+    }
+}
+
+
